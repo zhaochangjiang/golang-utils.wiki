@@ -1,4 +1,9 @@
-`package main
+package main
+import (
+	"log"
+
+	"github.com/zhaochangjiang/golang-utils/myutils"
+)
 
 
 func main() {
@@ -13,4 +18,3 @@ func main() {
 	log.Println(result)
 	log.Println(params)
 }
-`
