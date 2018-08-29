@@ -1,10 +1,5 @@
 `package main
 
-import (
-	"log"
-
-	"github.com/zhaochangjiang/golang-utils/myutils"
-)
 
 func main() {
 	params := make(map[string]string)
